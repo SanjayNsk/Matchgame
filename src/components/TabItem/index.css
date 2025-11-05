@@ -1,0 +1,12 @@
+.tab {
+  padding: 8px 16px;
+  border: 1px solid #cf60c8;
+  border-radius: 18px;
+  background: transparent;
+  cursor: pointer;
+  color: #ffffff;
+}
+.active {
+  text-decoration: underline;
+  color: #fec653;
+}
